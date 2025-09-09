@@ -1,0 +1,298 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body & Layout */
+body {
+  font-family: "Segoe UI", Roboto, system-ui, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+  min-height: 100vh;
+  padding: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Dark Mode Wrapper */
+.dark {
+  background: #0f172a;
+  color: #f1f5f9; /* default text color */
+  min-height: 100vh;
+}
+
+/* Header */
+.dark header {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+.dark header button {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+.dark header button:hover {
+  background: #475569;
+}
+
+/* Cards (ReadingList, Filters, Insights, etc.) */
+.dark .card {
+  background: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #475569;
+}
+
+/* Reading List items */
+.dark .reading-list .list-item {
+  background: #334155;
+  color: #f1f5f9;
+  border: 1px solid #475569;
+}
+
+/* Inputs (SearchBar, Filters) */
+.dark input,
+.dark select,
+.dark textarea {
+  background: #1e293b;
+  color: #f1f5f9;
+  border: 1px solid #475569;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #cbd5e1; /* readable placeholder */
+}
+
+/* Buttons inside cards (like Remove/Clear) */
+.dark button.danger {
+  background: #dc2626; /* danger buttons stay red */
+  color: white;
+}
+
+.dark button.danger:hover {
+  background: #b91c1c;
+}
+
+/* Links, small text, and spans */
+.dark a,
+.dark span,
+.dark h3,
+.dark p,
+.dark li {
+  color: #000000;
+}
+
+/* Optional: hover effects for cards & list items */
+.dark .card:hover,
+.dark .reading-list .list-item:hover {
+  background: #2b1d1d;
+}
+
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  
+  align-items: center;    /* horizontal centering */
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Header */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px;
+  background: linear-gradient(to right, #2563eb, #4f46e5);
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+header button {
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: none;
+  background: #fff;
+  color: #1d4ed8;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+header button:hover {
+  background: #f3f4f6;
+}
+
+/* Card (Reusable) */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+body.dark .card {
+  background: #1e293b;
+  color: #f1f5f9;
+}
+
+/* SearchBar */
+.search-bar {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.search-bar select,
+.search-bar input {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  flex: 1;
+}
+
+.search-bar select {
+  flex: 0.3;
+}
+
+.search-bar input:focus,
+.search-bar select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.3);
+}
+
+.search-bar button {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-bar button:hover {
+  background: #1e40af;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 20px;
+  padding: 16px;
+}
+
+.filters input[type="number"],
+.filters input[type="text"] {
+  padding: 6px 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  width: 80px;
+}
+
+.filters input:focus {
+  border-color: #2563eb;
+  outline: none;
+}
+
+.filters label {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Insights */
+.insights h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+.insights ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.insights ul li {
+  background: #dbeafe;
+  color: #1e3a8a;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Reading List */
+.reading-list h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #059669;
+  margin-bottom: 12px;
+}
+
+.reading-list ul {
+  list-style: none;
+  margin-top: 12px;
+}
+
+.reading-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f9fafb;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.reading-list li button {
+  background: none;
+  border: none;
+  color: #dc2626;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.reading-list li button:hover {
+  text-decoration: underline;
+}
+
+.reading-list .clear-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.reading-list .clear-btn:hover {
+  background: #b91c1c;
+}

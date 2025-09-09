@@ -1,0 +1,34 @@
+.card {
+  display: flex;
+  gap: 1rem;
+  background: #fff;
+  padding: 1rem;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.cover {
+  width: 100px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.info {
+  flex: 1;
+}
+.addBtn {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.addBtn:hover {
+  background: #1e40af;
+}
+.year {
+  font-size: 0.85rem;
+  color: rgb(0, 0, 0);
+}
